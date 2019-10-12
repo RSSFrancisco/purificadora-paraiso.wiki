@@ -1,6 +1,5 @@
 # **Bienvenido a la aplicación en Android de purificadora del paraíso!**
 Aplicación Móvil
-![Home](https://drive.google.com/drive/folders/1EBhYcLjIxYHj0cydtcty-GsvqJcnOQjt)
 
 * La app tieneuna ventana de inicio de sesión con su respectivo Id de usuario y la contraseña del mismo
 * Permite agregar nuevos clientes generando su codigo QR.
