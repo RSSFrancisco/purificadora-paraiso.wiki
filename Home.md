@@ -1,7 +1,7 @@
 # **Bienvenido a la aplicación en Android de purificadora del paraíso!**
 Aplicación Móvil
 
-* La app tieneuna ventana de inicio de sesión con su respectivo Id de usuario y la contraseña del mismo
+* La app tiene una ventana de inicio de sesión con su respectivo Id de usuario y la contraseña del mismo
 * Permite agregar nuevos clientes generando su codigo QR.
 * Se puede visualizar en un modulo la lista de clientes donde únicamente se podrá editar y guardar.
 * Dentro de la app se realizará la venta al marcar primero la visita mediante el escaneo de codigo QR.
